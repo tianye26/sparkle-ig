@@ -586,7 +586,7 @@ then
     fi
 
     # Inject Sparkle alternate icons
-    inject_custom_icons "$app_dir"
+    inject_custom_icons "$app_dir" || echo "Warning: icon injection failed, continuing without custom icons"
 
     declare_update_signer_queries "$app_dir"
 
